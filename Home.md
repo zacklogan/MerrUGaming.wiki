@@ -2,5 +2,5 @@
 
 **Current Content:**
 
-* How to install
-* Suggestions
+* [How To Install](https://github.com/zacklogan/MerrUGaming/wiki/Installation)
+* Suggestions (Coming Soon)
